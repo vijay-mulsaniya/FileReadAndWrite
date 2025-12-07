@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <style>
+        body {
+            font-family: Arial;
+            font-size: 14px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2a4d9b;
+        }
+
+        .header {
+            border-bottom: 2px solid #aaa;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #555;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .total-container {
+            margin-top: 20px;
+            text-align: right;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>INVOICE</h1>
+
+    <div class="header">
+        <p><span class="bold">Invoice No:</span> {{InvoiceNo}}</p>
+        <p><span class="bold">Date:</span> {{InvoiceDate}}</p>
+        <p><span class="bold">Customer:</span> {{CustomerName}}</p>
+    </div>
+
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Qty</th>
+            <th>Rate</th>
+            <th>Total</th>
+        </tr>
+
+        {{TableRows}}
+    </table>
+
+    <div class="total-container">
+        Grand Total: ₹{{GrandTotal}}
+    </div>
+
+    <div class="footer">
+        This is a computer-generated invoice and does not require a signature.
+    </div>
+
+</body>
+</html>
